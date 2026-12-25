@@ -1,0 +1,1 @@
+machine-hero.jpg is an AI-generated illustrative placeholder created for this site preview. It is not a photograph of OM ENGINEERING's workshop or equipment. Replace it with an approved company photograph before production.

@@ -1,0 +1,28 @@
+{
+  "name": "om-engineering-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-hosted OM Engineering catalogue, website CMS and enquiry CRM.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@simplewebauthn/server": "^13.3.3",
+    "better-sqlite3": "^11.8.1",
+    "csv-parse": "^7.0.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-session": "^1.18.1",
+    "helmet": "^8.0.0",
+    "multer": "^2.0.2",
+    "nodemailer": "^10.6.7",
+    "pdfkit": "^0.16.0",
+    "qrcode": "^1.5.4"
+  }
+}

@@ -1,0 +1,6 @@
+-- OM ENGINEERING schema is initialized from lib/db.js at server startup.
+-- This file is a compact reference; edit migrations in lib/db.js and back up data before schema changes.
+-- Tables: admins (password + encrypted TOTP fields), admin_passkeys, sessions, categories,
+-- products, product_images, product_specifications, gallery_albums, gallery_images, videos,
+-- enquiries, enquiry_notes, website_settings, faq_items, testimonials, analytics_events.
+-- Foreign keys are enabled and product/category, media, enquiry and note relations are documented in docs/DATABASE.md.
